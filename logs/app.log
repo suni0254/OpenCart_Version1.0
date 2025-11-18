@@ -1,0 +1,385 @@
+2025-11-09 20:21:31.302 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml"
+2025-11-09 20:21:31.317 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-09 20:21:31.554 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml
+
+2025-11-09 20:21:46.425 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ********
+2025-11-09 20:21:46.452 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-09 20:21:46.530 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+2025-11-09 20:21:50.237 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message
+2025-11-09 20:21:51.290 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC001_AccountRegistrationTest ********
+2025-11-09 21:05:12.336 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\crossbrowsertesting.xml"
+2025-11-09 21:05:12.351 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\crossbrowsertesting.xml] otherwise TestNG may fail or not work as expected.
+2025-11-09 21:05:12.661 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\crossbrowsertesting.xml
+
+2025-11-09 21:05:22.088 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ********
+2025-11-09 21:05:22.164 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-09 21:05:24.117 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ********
+2025-11-09 21:05:24.119 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-09 21:05:26.519 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+2025-11-09 21:05:26.668 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+2025-11-09 21:05:31.767 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message
+2025-11-09 21:05:31.884 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC001_AccountRegistrationTest ********
+2025-11-09 21:05:31.913 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message
+2025-11-09 21:05:32.059 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC001_AccountRegistrationTest ********
+2025-11-09 21:05:32.358 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ********
+2025-11-09 21:05:32.360 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-09 21:05:32.542 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+2025-11-09 21:05:34.187 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message
+2025-11-09 21:05:34.216 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC001_AccountRegistrationTest ********
+2025-11-09 21:39:09.739 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml"
+2025-11-09 21:39:09.753 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-09 21:39:09.990 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml
+
+2025-11-09 21:39:51.177 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml"
+2025-11-09 21:39:51.192 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-09 21:39:51.439 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml
+
+2025-11-09 21:42:03.819 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml"
+2025-11-09 21:42:03.832 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-09 21:42:04.066 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml
+
+2025-11-09 21:42:18.264 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ********
+2025-11-09 21:42:18.305 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-09 21:42:37.478 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml"
+2025-11-09 21:42:37.493 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-09 21:42:37.736 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml
+
+2025-11-09 21:42:42.002 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ********
+2025-11-09 21:42:42.026 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-09 21:43:14.350 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml"
+2025-11-09 21:43:14.366 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-09 21:43:14.608 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml
+
+2025-11-09 21:43:22.920 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ********
+2025-11-09 21:43:22.939 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-09 21:43:23.024 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+2025-11-09 21:43:27.020 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message
+2025-11-09 21:43:27.057 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC001_AccountRegistrationTest ********
+2025-11-10 13:25:20.457 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml"
+2025-11-10 13:25:20.482 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-10 13:25:20.832 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml
+
+2025-11-10 13:26:03.233 [main] INFO  testCases.TC002_LoginTest - ********* Starting TC002_LoginTest ***********
+2025-11-10 13:26:10.689 [main] INFO  testCases.TC002_LoginTest -  ************ Finished TC002_LoginTest *********
+2025-11-10 17:01:19.924 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml"
+2025-11-10 17:01:19.940 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-10 17:01:20.237 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml
+
+2025-11-10 17:01:42.489 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:01:42.496 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:01:42.499 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:01:43.684 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:01:43.688 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:01:43.692 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:01:43.766 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:01:43.770 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:01:43.774 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:01:43.874 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:01:43.878 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:01:43.881 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:01:43.943 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:01:43.945 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:01:43.950 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:01:44.008 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:01:44.012 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:01:44.017 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:01:44.071 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:01:44.074 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:01:44.076 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:01:44.130 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:01:44.133 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:01:44.135 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:01:44.185 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:01:44.188 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:01:44.191 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:01:44.235 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:01:44.237 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:01:44.238 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:01:44.280 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:01:44.282 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:01:44.285 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:01:44.326 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:01:44.328 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:01:44.331 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:01:44.375 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:01:44.377 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:01:44.380 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:01:44.424 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:01:44.426 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:01:44.429 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:01:44.496 [main] INFO  testCases.TC003_LoginDDT -  ***************** Starting TC003_LoginDDT ****************
+2025-11-10 17:02:11.393 [main] INFO  testCases.TC003_LoginDDT - ************ Finished TC003_LoginDDT *************
+2025-11-10 17:02:11.406 [main] INFO  testCases.TC003_LoginDDT -  ***************** Starting TC003_LoginDDT ****************
+2025-11-10 17:02:23.875 [main] INFO  testCases.TC003_LoginDDT - ************ Finished TC003_LoginDDT *************
+2025-11-10 17:02:23.882 [main] INFO  testCases.TC003_LoginDDT -  ***************** Starting TC003_LoginDDT ****************
+2025-11-10 17:02:35.233 [main] INFO  testCases.TC003_LoginDDT - ************ Finished TC003_LoginDDT *************
+2025-11-10 17:02:35.241 [main] INFO  testCases.TC003_LoginDDT -  ***************** Starting TC003_LoginDDT ****************
+2025-11-10 17:02:47.646 [main] INFO  testCases.TC003_LoginDDT - ************ Finished TC003_LoginDDT *************
+2025-11-10 17:11:01.599 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml"
+2025-11-10 17:11:01.615 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-10 17:11:01.876 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml
+
+2025-11-10 17:11:32.920 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:11:32.927 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:11:32.933 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:11:34.048 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:11:34.050 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:11:34.053 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:11:34.114 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:11:34.116 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:11:34.123 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:11:34.200 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:11:34.202 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:11:34.206 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:11:34.263 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:11:34.268 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:11:34.269 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:11:34.342 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:11:34.346 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:11:34.349 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:11:34.408 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:11:34.412 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:11:34.416 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:11:34.472 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:11:34.475 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:11:34.477 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:11:34.567 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:11:34.569 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:11:34.573 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:11:34.676 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:11:34.682 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:11:34.684 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:11:34.775 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:11:34.780 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:11:34.783 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:11:34.854 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:11:34.866 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:11:34.873 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:11:34.953 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:11:34.954 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:11:34.957 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:11:35.019 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:11:35.025 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:11:35.027 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:11:35.095 [main] INFO  testCases.TC003_LoginDDT -  ***************** Starting TC003_LoginDDT ****************
+2025-11-10 17:11:45.455 [main] INFO  testCases.TC003_LoginDDT - ************ Finished TC003_LoginDDT *************
+2025-11-10 17:11:45.465 [main] INFO  testCases.TC003_LoginDDT -  ***************** Starting TC003_LoginDDT ****************
+2025-11-10 17:11:56.862 [main] INFO  testCases.TC003_LoginDDT - ************ Finished TC003_LoginDDT *************
+2025-11-10 17:11:56.871 [main] INFO  testCases.TC003_LoginDDT -  ***************** Starting TC003_LoginDDT ****************
+2025-11-10 17:12:01.389 [main] INFO  testCases.TC003_LoginDDT -  ***************** Starting TC003_LoginDDT ****************
+2025-11-10 17:12:13.839 [main] INFO  testCases.TC003_LoginDDT - ************ Finished TC003_LoginDDT *************
+2025-11-10 17:32:22.420 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml"
+2025-11-10 17:32:22.437 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-10 17:32:22.779 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml
+
+2025-11-10 17:32:54.158 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:32:54.164 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:32:54.171 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:32:55.420 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:32:55.422 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:32:55.426 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:32:55.499 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:32:55.501 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:32:55.504 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:32:55.574 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:32:55.576 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:32:55.580 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:32:55.640 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:32:55.644 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:32:55.646 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:32:55.711 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:32:55.716 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:32:55.717 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:32:55.776 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:32:55.779 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:32:55.785 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:32:55.855 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:32:55.858 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:32:55.865 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:32:55.928 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:32:55.935 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:32:55.937 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:32:55.991 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:32:55.994 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:32:55.996 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:32:56.026 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:32:56.037 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:32:56.040 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:32:56.083 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:32:56.090 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:32:56.092 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:32:56.128 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:32:56.128 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:32:56.130 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:32:56.169 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-10 17:32:56.173 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-10 17:32:56.177 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-10 17:32:56.244 [main] INFO  testCases.TC003_LoginDDT -  ***************** Starting TC003_LoginDDT ****************
+2025-11-10 17:33:06.406 [main] INFO  testCases.TC003_LoginDDT - ************ Finished TC003_LoginDDT *************
+2025-11-10 17:33:06.420 [main] INFO  testCases.TC003_LoginDDT -  ***************** Starting TC003_LoginDDT ****************
+2025-11-10 17:33:17.816 [main] INFO  testCases.TC003_LoginDDT - ************ Finished TC003_LoginDDT *************
+2025-11-10 17:33:17.833 [main] INFO  testCases.TC003_LoginDDT -  ***************** Starting TC003_LoginDDT ****************
+2025-11-10 17:33:22.661 [main] INFO  testCases.TC003_LoginDDT -  ***************** Starting TC003_LoginDDT ****************
+2025-11-11 09:58:49.662 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\grouping.xml"
+2025-11-11 09:58:49.679 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\grouping.xml] otherwise TestNG may fail or not work as expected.
+2025-11-11 09:58:50.046 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\grouping.xml
+
+2025-11-11 09:59:07.840 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ********
+2025-11-11 09:59:07.893 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-11 09:59:08.052 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+2025-11-11 09:59:12.926 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message
+2025-11-11 09:59:12.981 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC001_AccountRegistrationTest ********
+2025-11-11 09:59:18.372 [main] INFO  testCases.TC002_LoginTest - ********* Starting TC002_LoginTest ***********
+2025-11-11 09:59:20.856 [main] INFO  testCases.TC002_LoginTest -  ************ Finished TC002_LoginTest *********
+2025-11-13 21:14:19.666 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\grouping.xml"
+2025-11-13 21:14:19.685 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\grouping.xml] otherwise TestNG may fail or not work as expected.
+2025-11-13 21:14:19.975 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\grouping.xml
+
+2025-11-13 21:14:40.206 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ********
+2025-11-13 21:14:40.239 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-13 21:14:40.354 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+2025-11-13 21:14:44.311 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message
+2025-11-13 21:14:44.351 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC001_AccountRegistrationTest ********
+2025-11-13 21:14:47.991 [main] INFO  testCases.TC002_LoginTest - ********* Starting TC002_LoginTest ***********
+2025-11-13 21:14:50.364 [main] INFO  testCases.TC002_LoginTest -  ************ Finished TC002_LoginTest *********
+2025-11-13 21:19:55.397 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\grouping.xml"
+2025-11-13 21:19:55.409 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\grouping.xml] otherwise TestNG may fail or not work as expected.
+2025-11-13 21:19:55.679 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\grouping.xml
+
+2025-11-13 21:20:03.761 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ********
+2025-11-13 21:20:03.812 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-13 21:20:03.986 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+2025-11-13 21:20:08.849 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message
+2025-11-13 21:20:08.891 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC001_AccountRegistrationTest ********
+2025-11-13 21:20:12.560 [main] INFO  testCases.TC002_LoginTest - ********* Starting TC002_LoginTest ***********
+2025-11-13 21:27:28.091 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\test-output\testng-failed.xml"
+2025-11-13 21:27:28.120 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\test-output\testng-failed.xml] otherwise TestNG may fail or not work as expected.
+2025-11-13 21:27:28.522 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\test-output\testng-failed.xml
+
+2025-11-13 21:27:36.564 [main] INFO  testCases.TC002_LoginTest - ********* Starting TC002_LoginTest ***********
+2025-11-13 21:27:38.598 [main] INFO  testCases.TC002_LoginTest -  ************ Finished TC002_LoginTest *********
+2025-11-16 01:41:27.389 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml"
+2025-11-16 01:41:27.405 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-16 01:41:27.663 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml
+
+2025-11-16 01:41:41.256 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-16 01:41:41.269 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-16 01:41:41.273 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-16 01:41:42.527 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-16 01:41:42.531 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-16 01:41:42.533 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-16 01:41:42.592 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-16 01:41:42.595 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-16 01:41:42.599 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-16 01:41:42.654 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-16 01:41:42.656 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-16 01:41:42.658 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-16 01:41:42.706 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-16 01:41:42.709 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-16 01:41:42.712 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-16 01:41:42.777 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-16 01:41:42.779 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-16 01:41:42.783 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-16 01:41:42.852 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-16 01:41:42.869 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-16 01:41:42.882 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-16 01:41:42.963 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-16 01:41:42.965 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-16 01:41:42.976 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-16 01:41:43.035 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-16 01:41:43.039 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-16 01:41:43.041 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-16 01:41:43.084 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-16 01:41:43.090 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-16 01:41:43.092 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-16 01:41:43.128 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-16 01:41:43.131 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-16 01:41:43.133 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-16 01:41:43.172 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-16 01:41:43.176 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-16 01:41:43.178 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-16 01:41:43.231 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-16 01:41:43.233 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-16 01:41:43.235 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-16 01:41:43.268 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+2025-11-16 01:41:43.271 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2025-11-16 01:41:43.273 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+2025-11-16 01:41:43.333 [main] INFO  testCases.TC003_LoginDDT -  ***************** Starting TC003_LoginDDT ****************
+2025-11-16 01:41:46.678 [main] INFO  testCases.TC003_LoginDDT - ************ Finished TC003_LoginDDT *************
+2025-11-16 01:41:46.719 [main] INFO  testCases.TC003_LoginDDT -  ***************** Starting TC003_LoginDDT ****************
+2025-11-16 01:41:57.498 [main] INFO  testCases.TC003_LoginDDT - ************ Finished TC003_LoginDDT *************
+2025-11-16 01:41:57.510 [main] INFO  testCases.TC003_LoginDDT -  ***************** Starting TC003_LoginDDT ****************
+2025-11-16 01:41:59.782 [main] INFO  testCases.TC003_LoginDDT -  ***************** Starting TC003_LoginDDT ****************
+2025-11-16 01:45:02.251 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml"
+2025-11-16 01:45:02.265 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-16 01:45:02.546 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml
+
+2025-11-16 01:45:09.392 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ********
+2025-11-16 01:45:09.443 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-16 01:45:09.719 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+2025-11-16 01:45:15.384 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message
+2025-11-16 01:45:15.478 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC001_AccountRegistrationTest ********
+2025-11-16 01:45:21.444 [main] INFO  testCases.TC002_LoginTest - ********* Starting TC002_LoginTest ***********
+2025-11-16 01:45:23.809 [main] INFO  testCases.TC002_LoginTest -  ************ Finished TC002_LoginTest *********
+2025-11-16 01:46:33.050 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\crossbrowsertesting.xml"
+2025-11-16 01:46:33.064 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\crossbrowsertesting.xml] otherwise TestNG may fail or not work as expected.
+2025-11-16 01:46:33.467 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\crossbrowsertesting.xml
+
+2025-11-16 01:46:44.819 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ********
+2025-11-16 01:46:44.871 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-16 01:46:45.128 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+2025-11-16 01:46:48.213 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message
+2025-11-16 01:46:48.304 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC001_AccountRegistrationTest ********
+2025-11-16 01:48:51.813 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\crossbrowsertesting.xml"
+2025-11-16 01:48:51.863 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\crossbrowsertesting.xml] otherwise TestNG may fail or not work as expected.
+2025-11-16 01:48:52.675 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\crossbrowsertesting.xml
+
+2025-11-16 01:48:59.736 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ********
+2025-11-16 01:48:59.771 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-16 01:49:00.040 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+2025-11-16 01:49:03.343 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message
+2025-11-16 01:49:03.499 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC001_AccountRegistrationTest ********
+2025-11-16 01:49:05.323 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ********
+2025-11-16 01:49:05.327 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-16 01:49:05.580 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+2025-11-16 01:49:07.375 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message
+2025-11-16 01:49:07.447 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC001_AccountRegistrationTest ********
+2025-11-18 09:32:32.063 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml"
+2025-11-18 09:32:32.082 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-18 09:33:17.116 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml"
+2025-11-18 09:33:17.131 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-18 09:33:34.319 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ********
+2025-11-18 09:33:34.364 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-18 09:33:34.515 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+2025-11-18 09:33:39.723 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message
+2025-11-18 09:33:39.790 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC001_AccountRegistrationTest ********
+2025-11-18 09:33:44.769 [main] INFO  testCases.TC002_LoginTest - ********* Starting TC002_LoginTest ***********
+2025-11-18 09:33:47.260 [main] INFO  testCases.TC002_LoginTest -  ************ Finished TC002_LoginTest *********
+2025-11-18 09:59:49.128 [main] DEBUG org.testng.TestNG - suiteXmlPath: "D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml"
+2025-11-18 09:59:49.147 [main] WARN  org.testng.xml.TestNGContentHandler - It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [D:\Projects\JAVA\JAVA Learning\OpenCart_Version1.0\master.xml] otherwise TestNG may fail or not work as expected.
+2025-11-18 10:00:01.894 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Starting TC001_AccountRegistrationTest ********
+2025-11-18 10:00:01.937 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-18 10:00:02.073 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register Link
+2025-11-18 10:00:08.788 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message
+2025-11-18 10:00:08.851 [main] INFO  testCases.TC001_AccountRegistrationTest - ****** Finished TC001_AccountRegistrationTest ********
+2025-11-18 10:00:14.584 [main] INFO  testCases.TC002_LoginTest - ********* Starting TC002_LoginTest ***********
+2025-11-18 10:00:17.005 [main] INFO  testCases.TC002_LoginTest -  ************ Finished TC002_LoginTest *********
